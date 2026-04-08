@@ -1,0 +1,4 @@
+bazel-bin
+bazel-dugs
+bazel-out
+bazel-testlogs
